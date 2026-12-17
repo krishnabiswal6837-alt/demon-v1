@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: demon-v1
-    env: node
-    plan: free
-    buildCommand: npm install
-    startCommand: npm start
