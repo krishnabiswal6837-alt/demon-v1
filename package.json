@@ -1,0 +1,17 @@
+{
+  "name": "demon-v1-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Lightweight WhatsApp AI chatbot powered by Baileys and Groq",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "pino": "^9.6.0"
+  }
+}
